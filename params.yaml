@@ -1,0 +1,9 @@
+train:
+  drift_threshold: 0.4
+  min_data_rows: 10
+  catboost_params:
+    iterations: 150
+    depth: 6
+    learning_rate: 0.1
+    loss_function: Logloss
+    verbose: False

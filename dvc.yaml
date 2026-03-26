@@ -1,0 +1,9 @@
+stages:
+  train:
+    cmd: echo "Training is handled by FastAPI Pipeline service"
+    params:
+      - train.drift_threshold
+      - train.catboost_params
+    outs:
+      - models/model.cbm:
+          cache: false
